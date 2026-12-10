@@ -1,21 +1,19 @@
 class Solution {
-    vector<int> x = {-1,1,0,0};
-    vector<int> y = {0,0,-1,1};
-
+    vector<int> x = {0,0,-1,1};
+    vector<int> y = {-1,1,0,0};
 private:
-    bool isValid(int i,int j, int n , int m){
+    bool isValid(int i,int j, int n ,int m){
         if(i<0 || i>=n || j<0 || j>=m) return false;
         return true;
     }
-
-    void dfs(int i,int j,int n,int m, vector<vector<bool>> &visited, vector<vector<char>> &grid){
-        visited[i][j] = true;
+    void dfs(int i, int j, int n, int m, vector<vector<bool>> &visited, vector<vector<char>> &grid){
+        visited[i][j]=  true;
 
         for(int k=0;k<4;k++){
             int r = i + x[k];
-            int c = j + y[k];
+            int c = j+ y[k];
 
-            if(isValid(r,c,n,m) && !visited[r][c] && grid[r][c]=='1'){
+            if(isValid(r,c,n,m)&& !visited[r][c] && grid[r][c]=='1'){
                 dfs(r,c,n,m,visited,grid);
             }
         }
@@ -24,15 +22,14 @@ public:
     int numIslands(vector<vector<char>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
-        int count =0;
-
+        int count = 0;
         vector<vector<bool>> visited(n,vector<bool>(m,false));
 
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(!visited[i][j] && grid[i][j]=='1'){
-                    dfs(i,j,n,m,visited,grid);
                     count++;
+                    dfs(i,j,n,m,visited,grid);
                 }
             }
         }
