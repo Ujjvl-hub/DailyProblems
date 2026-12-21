@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0038-count-and-say) |
 | [0076-minimum-window-substring](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0125-valid-palindrome) |
 | [0415-add-strings](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0500-keyboard-row) |
 | [0678-valid-parenthesis-string](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0678-valid-parenthesis-string) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0125-valid-palindrome) |
 | [0832-flipping-an-image](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0832-flipping-an-image) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2396-strictly-palindromic-number](https://github.com/Ujjvl-hub/DailyProblems/tree/master/2396-strictly-palindromic-number) |
