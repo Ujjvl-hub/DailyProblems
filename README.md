@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0162-find-peak-element) |
@@ -757,6 +758,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 | [0645-set-mismatch](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -786,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0077-combinations) |
+| [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 ## Geometry
 |  |
 | ------- |
