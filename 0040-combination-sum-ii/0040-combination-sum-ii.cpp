@@ -1,26 +1,29 @@
 class Solution {
-public:
-    void combination(int ind, vector<vector<int>>&ans,vector<int>&ds,vector<int>&candidates,int target){
-        if(target==0){
-            ans.push_back(ds);
+private:
+    void check(int sum, int i, int target, vector<int> &temp, vector<vector<int>> &res,vector<int> &candidates){    
+        if(sum==target){
+            res.push_back(temp);
             return;
         }
-        for(int i=ind;i<candidates.size();i++){
-            if(i>ind && candidates[i]==candidates[i-1]) continue;
-            if(target<candidates[i] ) break;
 
-            ds.push_back(candidates[i]);
-            combination(i+1,ans,ds,candidates,target-candidates[i]);
-            ds.pop_back();
+        if(sum>target || i==candidates.size()) return;
+        for(int start = i;start<candidates.size();start++){
+            if(start>i && candidates[start]==candidates[start-1]) continue;
+        
+            temp.push_back(candidates[start]);
+            check(sum+candidates[start],start+1,target,temp,res,candidates);
+
+            temp.pop_back();
         }
+        
     }
+public:
     vector<vector<int>> combinationSum2(vector<int>& candidates, int target) {
-        sort(candidates.begin(), candidates.end());
-        vector<vector<int>>ans;
-        vector<int>ds;
-        combination(0,ans,ds,candidates,target);
-        return ans;
+        vector<vector<int>> res;
+        vector<int> temp;
 
+        sort(candidates.begin(),candidates.end());
+        check(0,0,target,temp,res,candidates);
+        return res;
     }
-
 };
