@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0930-binary-subarrays-with-sum) |
+| [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1004-max-consecutive-ones-iii) |
@@ -480,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0867-transpose-matrix) |
+| [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1254-number-of-closed-islands) |
@@ -765,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 | [0645-set-mismatch](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0832-flipping-an-image) |
+| [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ujjvl-hub/DailyProblems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2401-longest-nice-subarray](https://github.com/Ujjvl-hub/DailyProblems/tree/master/2401-longest-nice-subarray) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Ujjvl-hub/DailyProblems/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -794,6 +797,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
+| [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 ## Geometry
 |  |
 | ------- |
@@ -823,4 +827,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Ujjvl-hub/DailyProblems/tree/master/2104-sum-of-subarray-ranges) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
