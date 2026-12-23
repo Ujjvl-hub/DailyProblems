@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0130-surrounded-regions) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0038-count-and-say) |
 | [0076-minimum-window-substring](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0125-valid-palindrome) |
 | [0415-add-strings](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0415-add-strings) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0101-symmetric-tree) |
@@ -464,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0417-pacific-atlantic-water-flow) |
@@ -788,6 +792,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
 ## Geometry
 |  |
