@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
@@ -389,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -794,6 +796,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
