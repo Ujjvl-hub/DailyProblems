@@ -1,16 +1,17 @@
 class Solution {
-    private:
-    bool dfs(int node, int c , vector<int> &color, vector<vector<int>>& graph){
-        color[node] = c;
-
-        for(auto i: graph[node]){
-            if(color[i]==-1){   // 1-c make 0 and 1 after every switch
-                if(!dfs(i,1-c,color,graph))  
-                    return false;
+private:
+    bool dfs(int i, int c,vector<int> &color, vector<vector<int>> &graph){
+        color[i] = c;
+        // graph[i] = c;
+        for(auto v: graph[i]){
+            if(color[v]==-1){
+                if(dfs(v,1-c,color,graph)) return true;
             }
-            else if(color[i]!=-1 && color[i]==c) return false;
+            else if(color[v]==c){
+                return true;
+            }
         }
-        return true;
+        return false;
     }
 public:
     bool isBipartite(vector<vector<int>>& graph) {
@@ -19,8 +20,7 @@ public:
         vector<int> color(n,-1);
         for(int i=0;i<n;i++){
             if(color[i]==-1){
-                if(!dfs(i,0,color,graph))
-                    return false;
+                if(dfs(i,0,color,graph)) return false;
             }
         }
         return true;
