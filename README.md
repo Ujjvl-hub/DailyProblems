@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0494-target-sum) |
 | [0500-keyboard-row](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0500-keyboard-row) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0542-01-matrix) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0678-valid-parenthesis-string) |
@@ -832,10 +834,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0494-target-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -846,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0494-target-sum) |
 | [0980-unique-paths-iii](https://github.com/Ujjvl-hub/DailyProblems/tree/master/0980-unique-paths-iii) |
 ## Geometry
 |  |
